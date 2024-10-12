@@ -50,3 +50,8 @@ Run [austin](https://github.com/P403n1x87/austin) profiler on multiprocessing ch
 [fstrings in debug logging statements are not lazy.](https://google.github.io/styleguide/pyguide.html#3101-logging)
 
 <img width="563" alt="image" src="https://github.com/user-attachments/assets/6ce4f82a-7163-4a3d-a7f4-2742bf278374">
+
+***
+
+<img width="1315" alt="image" src="https://github.com/user-attachments/assets/9d3926db-64f1-4717-ba68-cce436a9cc8c">
+
