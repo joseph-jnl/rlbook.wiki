@@ -55,3 +55,6 @@ Run [austin](https://github.com/P403n1x87/austin) profiler on multiprocessing ch
 
 <img width="1315" alt="image" src="https://github.com/user-attachments/assets/9d3926db-64f1-4717-ba68-cce436a9cc8c">
 
+<img width="1191" alt="image" src="https://github.com/user-attachments/assets/a9eb5ff6-b7de-46b1-841f-328c9deaeb26">
+
+
