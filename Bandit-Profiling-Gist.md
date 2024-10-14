@@ -59,4 +59,7 @@ Run [austin](https://github.com/P403n1x87/austin) profiler on multiprocessing ch
 
 ![image](https://github.com/user-attachments/assets/06bebc4d-49c1-4a3a-be34-3b5caf340d01)
 
+***
+
+<img width="490" alt="image" src="https://github.com/user-attachments/assets/c1738019-6551-482f-aa0c-adfc2b5dcb70">
 
