@@ -31,7 +31,7 @@ Run [austin](https://github.com/P403n1x87/austin) profiler on multiprocessing ch
 >     "partial" : Convert OmegaConf containers to dict and list, except Structured Configs.
 >     "all" : Convert everything to primitive containers
 
-<img width="509" alt="image" src="https://github.com/user-attachments/assets/8778a68f-82a8-4459-bb6d-78c2c4107467">
+![image](https://github.com/user-attachments/assets/15777d16-860a-4e48-9b21-421ef0a100f6)
 
 <img width="1318" alt="image" src="https://github.com/user-attachments/assets/df608a06-1c4c-47b6-b9d9-d72f93f765a2">
 
