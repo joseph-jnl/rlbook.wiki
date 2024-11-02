@@ -33,8 +33,6 @@ Run [austin](https://github.com/P403n1x87/austin) profiler on multiprocessing ch
 
 ![image](https://github.com/user-attachments/assets/15777d16-860a-4e48-9b21-421ef0a100f6)
 
-<img width="1318" alt="image" src="https://github.com/user-attachments/assets/df608a06-1c4c-47b6-b9d9-d72f93f765a2">
-
 ![image](https://github.com/user-attachments/assets/874bc5cd-49a6-4bb8-96ab-e7a76cb0fc43)
 
 <img width="1177" alt="image" src="https://github.com/user-attachments/assets/96eef3bf-a8a1-467e-96d3-76b2f27b8c25">
